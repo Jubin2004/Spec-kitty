@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-04-15T12:43:46.097307+00:00",
+  "friendly_name": "feature",
+  "mission_id": "01KP8JPHZXTVQ5YHD7Q5J4E0E5",
+  "mission_number": null,
+  "mission_slug": "feature-01KP8JPH",
+  "mission_type": "software-dev",
+  "slug": "feature-01KP8JPH",
+  "target_branch": "main"
+}
